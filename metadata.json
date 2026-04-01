@@ -1,0 +1,5 @@
+{
+  "name": "DisasterGuard AI",
+  "description": "Smart Disaster Alert System using Gemini Vision for real-time fire, smoke, and flood detection with Email and SMS alerts.",
+  "requestFramePermissions": ["camera"]
+}
